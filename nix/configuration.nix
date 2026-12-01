@@ -144,7 +144,6 @@ virtualisation.docker.enable = true;
 services.twingate.enable = true;
 
 
-
 services.xserver.videoDrivers = [ "nvidia" ];
   hardware = {
     nvidia = {
