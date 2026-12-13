@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, pkgs, inputs, ... }:
 
 {
   imports = [
@@ -114,7 +114,8 @@ programs.nix-ld.libraries = with pkgs; [
       };
     };
   };
-
+  networking.wireguard.enable = true;
+virtualisation.docker.enable = true;
   nixpkgs.config.allowUnfree = true;
   #až k useru je tohle nastaveni nvidia grafiky + zapnuti hyprlandu
   programs.hyprland = {
@@ -140,6 +141,7 @@ programs.nix-ld.libraries = with pkgs; [
   };
 
 
+services.twingate.enable = true;
 
 
 
@@ -158,8 +160,6 @@ services.xserver.videoDrivers = [ "nvidia" ];
   };
     programs.gamemode.enable = true;
     programs.gamemode.enableRenice = true;
-
-
 
   
   programs.hyprlock.enable = true;

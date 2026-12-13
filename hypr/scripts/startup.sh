@@ -10,4 +10,7 @@ hyprlock &
 
 ~/.config/hypr/scripts/start-awww.sh &
 
-hyprsunset -t 4000
+hyprsunset -t 4000 &
+
+llama-server --models-preset .config/llama-server/model.ini & disown llama-server &
+

@@ -57,6 +57,7 @@
             pkgsUnstable.bottles
             pkgsUnstable.cisco-packet-tracer_9
             pkgsUnstable.opencode
+            pkgsUnstable.llama-cpp-vulkan
           ];
 
           fonts.fontconfig.enable = true;
@@ -67,5 +68,5 @@
         }
       ];
     };
-  };
+   };
 }
